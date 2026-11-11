@@ -1,0 +1,3 @@
+ItemScribe v5.41
+
+- Resize handle styles.

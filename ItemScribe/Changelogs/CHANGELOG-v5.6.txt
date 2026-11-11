@@ -1,0 +1,4 @@
+ItemScribe v5.6
+
+- Full [close button in GUI - error if disable minimapbutton and reloadui - elements
+  still overlapping].

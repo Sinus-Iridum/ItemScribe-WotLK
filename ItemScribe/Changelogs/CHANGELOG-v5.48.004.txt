@@ -1,0 +1,5 @@
+ItemScribe v5.48.004
+
+- Version: 5.48.004.
+- 5.48d → 5.48.004 because a/b/c/d represented four successive hotfixes.
+- Author: Sinus_Iridum.

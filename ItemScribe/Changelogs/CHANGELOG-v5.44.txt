@@ -1,0 +1,3 @@
+ItemScribe v5.44
+
+- Resize import hotfix.

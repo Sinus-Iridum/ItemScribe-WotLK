@@ -1,0 +1,3 @@
+ItemScribe v5.43
+
+- Resize handle visual pass.

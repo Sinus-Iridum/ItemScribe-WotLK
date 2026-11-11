@@ -1,0 +1,14 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/ItemScribe-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## X-ItemScribeBuild: WotLK 3.3.5a v5.48.008
+## Interface: 30300
+## Title: ItemScribe
+## Notes: Persistent item notes with profiles, multi-notes per item, profile-wide notes manager GUI, minimap button, settings.
+## Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## Version: 5.48.008
+## SavedVariables: ItemScribeDB
+
+ItemScribe_Core.lua
+ItemScribe_GUI.lua
+

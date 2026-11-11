@@ -1,0 +1,114 @@
+ItemScribe for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/ItemScribe-WotLK
+
+v5.48.008
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v5.48.007
+- Fixed UTF-8 handling.
+
+v5.48.006
+- Release details unavailable.
+
+v5.48.005
+- Release details unavailable.
+
+v5.48.004
+- Version: 5.48.004.
+- 5.48d → 5.48.004 because a/b/c/d represented four successive hotfixes.
+- Author: Sinus_Iridum.
+
+v5.48
+- Config layout scroll hotfix.
+
+v5.47
+- Category config layout hotfix.
+
+v5.46
+- Category config polish.
+
+v5.45
+- Categories core.
+
+v5.44
+- Resize import hotfix.
+
+v5.43
+- Resize handle visual pass.
+
+v5.42
+- Import export lock.
+
+v5.41
+- Resize handle styles.
+
+v5.40
+- Dynamic resize.
+
+v5.39
+- A syntax hotfix.
+
+v5.38
+- Wrap stability.
+
+v5.37
+- Cleanup stable.
+
+v5.30
+- Release details unavailable.
+
+v5.13
+- Title close esc FULL.
+
+v5.11
+- Release details unavailable.
+
+v5.10
+- Release details unavailable.
+
+v5.9
+- Release details unavailable.
+
+v5.8
+- Release details unavailable.
+
+v5.6
+- Full [close button in GUI - error if disable minimapbutton and reloadui - elements
+  still overlapping].
+
+v5.4
+- Release details unavailable.
+
+v5.3
+- Wrathsafe.
+
+v5.2
+- Release details unavailable.
+
+v5.1
+- Release details unavailable.
+
+v5.0
+- Release details unavailable.
+
+v4.0
+- Release details unavailable.
+
+v3.4
+- Release details unavailable.
+
+v3.3
+- Release details unavailable.
+
+v3.2
+- Release details unavailable.
+
+v3.1
+- Release details unavailable.
+
+v3.0
+- Release details unavailable.
+

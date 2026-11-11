@@ -1,0 +1,3 @@
+ItemScribe v5.39
+
+- A syntax hotfix.

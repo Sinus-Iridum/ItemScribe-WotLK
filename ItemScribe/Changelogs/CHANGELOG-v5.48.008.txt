@@ -1,0 +1,4 @@
+ItemScribe v5.48.008
+
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.

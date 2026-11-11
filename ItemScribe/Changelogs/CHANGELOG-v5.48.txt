@@ -1,0 +1,3 @@
+ItemScribe v5.48
+
+- Config layout scroll hotfix.

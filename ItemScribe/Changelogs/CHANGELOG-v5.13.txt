@@ -1,0 +1,3 @@
+ItemScribe v5.13
+
+- Title close esc FULL.
